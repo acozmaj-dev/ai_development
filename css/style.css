@@ -1273,3 +1273,24 @@ section {
         width: 100%;
     }
 }
+
+/* Learn More Link Style */
+.learn-more-link {
+    display: inline-block;
+    margin-top: 1rem;
+    color: var(--primary-color);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.9rem;
+    transition: var(--transition);
+}
+
+.learn-more-link:hover {
+    color: var(--secondary-color);
+    transform: translateX(5px);
+}
+
+/* Deep Learning Resources Section */
+.dl-resources {
+    background: var(--light-bg);
+}

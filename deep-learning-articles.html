@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore deep learning articles, analysis, and code examples. Learn about neural networks, CNNs, RNNs, transformers, and more.">
+    <meta name="keywords" content="Deep Learning, Neural Networks, CNN, RNN, Transformer, PyTorch, TensorFlow">
+    <title>Deep Learning Articles - AI Development</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">AI<span class="highlight">Dev</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="index.html#projects">Projects</a></li>
+                <li><a href="index.html#resources">Resources</a></li>
+                <li><a href="ml-articles.html" class="active">ML Articles</a></li>
+                <li><a href="deep-learning-articles.html" class="active">DL Articles</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+            <button class="nav-toggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="fade-in">Deep Learning <span class="gradient-text">Articles</span></h1>
+                <p class="hero-subtitle fade-in">Neural networks, architectures, and cutting-edge research</p>
+                <div class="hero-buttons fade-in">
+                    <a href="#articles" class="btn btn-primary">Browse Articles</a>
+                    <a href="index.html#resources" class="btn btn-secondary">More Resources</a>
+                </div>
+            </div>
+            <div class="hero-visual fade-in">
+                <div class="ai-orb" style="background: var(--gradient-2);"></div>
+                <div class="ai-orb ai-orb-2" style="background: var(--gradient-1);"></div>
+                <div class="ai-orb ai-orb-3" style="background: var(--gradient-3);"></div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll Down</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- Introduction Section -->
+    <section class="intro">
+        <div class="container">
+            <h2 class="section-title">Welcome to <span class="highlight">Deep Learning</span></h2>
+            <div class="intro-content">
+                <p>Deep Learning has revolutionized artificial intelligence, enabling breakthroughs in image recognition, natural language processing, speech recognition, and more. This collection explores the fundamentals and advanced concepts of neural networks.</p>
+                <p>From basic perceptrons to transformer architectures, you'll find comprehensive guides, code implementations, and analysis of the latest research.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="categories">
+        <div class="container">
+            <h2 class="section-title">Browse by <span class="highlight">Architecture</span></h2>
+            <div class="categories-grid">
+                <a href="#feedforward" class="category-card">
+                    <div class="category-icon">🧱</div>
+                    <h3>Feedforward Networks</h3>
+                    <p>MLP, perceptrons, and basic neural network architectures</p>
+                </a>
+                <a href="#cnn" class="category-card">
+                    <div class="category-icon">👁️</div>
+                    <h3>Convolutional Neural Networks</h3>
+                    <p>CNNs for image processing and computer vision</p>
+                </a>
+                <a href="#rnn" class="category-card">
+                    <div class="category-icon">🔄</div>
+                    <h3>Recurrent Networks</h3>
+                    <p>RNNs, LSTMs, and GRUs for sequence data</p>
+                </a>
+                <a href="#transformer" class="category-card">
+                    <div class="category-icon">🔮</div>
+                    <h3>Transformers</h3>
+                    <p>Attention mechanisms and transformer architectures</p>
+                </a>
+                <a href="#generative" class="category-card">
+                    <div class="category-icon">🎨</div>
+                    <h3>Generative Models</h3>
+                    <p>GANs, VAEs, and diffusion models</p>
+                </a>
+                <a href="#reinforcement" class="category-card">
+                    <div class="category-icon">🎮</div>
+                    <h3>Deep RL</h3>
+                    <p>Deep reinforcement learning algorithms</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Articles Section -->
+    <section id="articles" class="articles">
+        <div class="container">
+            <h2 class="section-title">Featured <span class="highlight">Articles</span></h2>
+            <div class="articles-grid">
+                <!-- Article 1 -->
+                <article class="article-card">
+                    <div class="article-image">
+                        <div class="article-placeholder">🧠</div>
+                    </div>
+                    <div class="article-content">
+                        <div class="article-meta">
+                            <span class="article-category">Feedforward Networks</span>
+                            <span class="article-date">Nov 10, 2024</span>
+                        </div>
+                        <h3>Understanding Neural Networks: From Perceptron to MLP</h3>
+                        <p>A comprehensive guide to understanding neural networks, including activation functions, backpropagation, and implementation from scratch.</p>
+                        <div class="article-tags">
+                            <span class="tag">Neural Networks</span>
+                            <span class="tag">Backpropagation</span>
+                            <span class="tag">Python</span>
+                        </div>
+                        <a href="#" class="read-more">Read Article →</a>
+                    </div>
+                </article>
+
+                <!-- Article 2 -->
+                <article class="article-card">
+                    <div class="article-image">
+                        <div class="article-placeholder">👁️</div>
+                    </div>
+                    <div class="article-content">
+                        <div class="article-meta">
+                            <span class="article-category">CNN</span>
+                            <span class="article-date">Oct 28, 2024</span>
+                        </div>
+                        <h3>Convolutional Neural Networks for Image Classification</h3>
+                        <p>Learn how CNNs work, from convolutional layers to pooling, and build your own image classifier from scratch.</p>
+                        <div class="article-tags">
+                            <span class="tag">CNN</span>
+                            <span class="tag">Computer Vision</span>
+                            <span class="tag">PyTorch</span>
+                        </div>
+                        <a href="#" class="read-more">Read Article →</a>
+                    </div>
+                </article>
+
+                <!-- Article 3 -->
+                <article class="article-card">
+                    <div class="article-image">
+                        <div class="article-placeholder">🔄</div>
+                    </div>
+                    <div class="article-content">
+                        <div class="article-meta">
+                            <span class="article-category">RNN</span>
+                            <span class="article-date">Oct 15, 2024</span>
+                        </div>
+                        <h3>LSTM and GRU: Solving the Vanishing Gradient Problem</h3>
+                        <p>Deep dive into recurrent neural networks, understanding why RNNs struggle with long sequences and how LSTM/GRU solve it.</p>
+                        <div class="article-tags">
+                            <span class="tag">RNN</span>
+                            <span class="tag">LSTM</span>
+                            <span class="tag">Sequence Modeling</span>
+                        </div>
+                        <a href="#" class="read-more">Read Article →</a>
+                    </div>
+                </article>
+
+                <!-- Article 4 -->
+                <article class="article-card">
+                    <div class="article-image">
+                        <div class="article-placeholder">🔮</div>
+                    </div>
+                    <div class="article-content">
+                        <div class="article-meta">
+                            <span class="article-category">Transformer</span>
+                            <span class="article-date">Sep 30, 2024</span>
+                        </div>
+                        <h3>The Transformer Architecture: Attention Is All You Need</h3>
+                        <p>Understanding the transformer architecture, self-attention mechanisms, and how they revolutionized NLP.</p>
+                        <div class="article-tags">
+                            <span class="tag">Transformer</span>
+                            <span class="tag">Attention</span>
+                            <span class="tag">NLP</span>
+                        </div>
+                        <a href="#" class="read-more">Read Article →</a>
+                    </div>
+                </article>
+
+                <!-- Article 5 -->
+                <article class="article-card">
+                    <div class="article-image">
+                        <div class="article-placeholder">🎨</div>
+                    </div>
+                    <div class="article-content">
+                        <div class="article-meta">
+                            <span class="article-category">Generative Models</span>
+                            <span class="article-date">Sep 18, 2024</span>
+                        </div>
+                        <h3>Generative Adversarial Networks: A Practical Guide</h3>
+                        <p>Learn how GANs work, their architecture, training challenges, and applications in image generation.</p>
+                        <div class="article-tags">
+                            <span class="tag">GAN</span>
+                            <span class="tag">Generative AI</span>
+                            <span class="tag">TensorFlow</span>
+                        </div>
+                        <a href="#" class="read-more">Read Article →</a>
+                    </div>
+                </article>
+
+                <!-- Article 6 -->
+                <article class="article-card">
+                    <div class="article-image">
+                        <div class="article-placeholder">🎮</div>
+                    </div>
+                    <div class="article-content">
+                        <div class="article-meta">
+                            <span class="article-category">Deep RL</span>
+                            <span class="article-date">Sep 05, 2024</span>
+                        </div>
+                        <h3>Deep Q-Learning: Combining DQN with Deep Learning</h3>
+                        <p>Understanding how deep reinforcement learning combines Q-learning with neural networks for complex environments.</p>
+                        <div class="article-tags">
+                            <span class="tag">DQN</span>
+                            <span class="tag">Reinforcement Learning</span>
+                            <span class="tag">Gym</span>
+                        </div>
+                        <a href="#" class="read-more">Read Article →</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Code Examples Section -->
+    <section class="code-examples">
+        <div class="container">
+            <h2 class="section-title">Code <span class="highlight">Examples</span></h2>
+            <div class="code-grid">
+                <div class="code-card">
+                    <div class="code-header">
+                        <span class="code-icon">📝</span>
+                        <h3>Simple Neural Network</h3>
+                    </div>
+                    <div class="code-preview">
+                        <pre><code>import torch
+import torch.nn as nn
+
+class SimpleNN(nn.Module):
+    def __init__(self):
+        super().__init__()
+        self.fc1 = nn.Linear(784, 256)
+        self.fc2 = nn.Linear(256, 128)
+        self.fc3 = nn.Linear(128, 10)
+        self.relu = nn.ReLU()</code></pre>
+                    </div>
+                    <a href="#" class="view-code">View Full Code →</a>
+                </div>
+
+                <div class="code-card">
+                    <div class="code-header">
+                        <span class="code-icon">📝</span>
+                        <h3>CNN Architecture</h3>
+                    </div>
+                    <div class="code-preview">
+                        <pre><code>import torch.nn as nn
+
+class CNN(nn.Module):
+    def __init__(self):
+        super().__init__()
+        self.conv1 = nn.Conv2d(3, 32, 3, padding=1)
+        self.pool = nn.MaxPool2d(2, 2)
+        self.conv2 = nn.Conv2d(32, 64, 3, padding=1)</code></pre>
+                    </div>
+                    <a href="#" class="view-code">View Full Code →</a>
+                </div>
+
+                <div class="code-card">
+                    <div class="code-header">
+                        <span class="code-icon">📝</span>
+                        <h3>Transformer Encoder</h3>
+                    </div>
+                    <div class="code-preview">
+                        <pre><code>import torch.nn as nn
+
+class TransformerEncoder(nn.Module):
+    def __init__(self, d_model, nhead):
+        super().__init__()
+        encoder_layer = nn.TransformerEncoderLayer(
+            d_model=d_model, nhead=nhead
+        )
+        self.transformer_encoder = nn.TransformerEncoder(
+            encoder_layer, num_layers=6
+        )</code></pre>
+                    </div>
+                    <a href="#" class="view-code">View Full Code →</a>
+                </div>
+
+                <div class="code-card">
+                    <div class="code-header">
+                        <span class="code-icon">📝</span>
+                        <h3>ResNet Block</h3>
+                    </div>
+                    <div class="code-preview">
+                        <pre><code>import torch.nn as nn
+
+class ResidualBlock(nn.Module):
+    def __init__(self, in_channels, out_channels):
+        super().__init__()
+        self.conv1 = nn.Conv2d(in_channels, out_channels, 3, padding=1)
+        self.conv2 = nn.Conv2d(out_channels, out_channels, 3, padding=1)
+        self.shortcut = nn.Conv2d(in_channels, out_channels, 1)</code></pre>
+                    </div>
+                    <a href="#" class="view-code">View Full Code →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resources Section -->
+    <section class="dl-resources">
+        <div class="container">
+            <h2 class="section-title">Additional <span class="highlight">Resources</span></h2>
+            <div class="resources-grid">
+                <div class="resource-card">
+                    <div class="resource-icon">📚</div>
+                    <h3>Recommended Books</h3>
+                    <ul>
+                        <li><a href="#">"Deep Learning" by Goodfellow, Bengio, Courville</a></li>
+                        <li><a href="#">"Deep Learning with Python" by François Chollet</a></li>
+                        <li><a href="#">"Dive into Deep Learning" (Free Online Book)</a></li>
+                    </ul>
+                </div>
+                <div class="resource-card">
+                    <div class="resource-icon">🎓</div>
+                    <h3>Courses</h3>
+                    <ul>
+                        <li><a href="#">Deep Learning Specialization (Coursera)</a></li>
+                        <li><a href="#">Fast.ai Practical Deep Learning</a></li>
+                        <li><a href="#">Stanford CS231n: CNNs for Visual Recognition</a></li>
+                    </ul>
+                </div>
+                <div class="resource-card">
+                    <div class="resource-icon">🔬</div>
+                    <h3>Research Papers</h3>
+                    <ul>
+                        <li><a href="#">"Attention Is All You Need" (Transformer)</a></li>
+                        <li><a href="#">"Deep Residual Learning for Image Recognition" (ResNet)</a></li>
+                        <li><a href="#">"Generative Adversarial Nets" (GAN)</a></li>
+                    </ul>
+                </div>
+                <div class="resource-card">
+                    <div class="resource-icon">🛠️</div>
+                    <h3>Tools & Libraries</h3>
+                    <ul>
+                        <li><a href="#">PyTorch Documentation</a></li>
+                        <li><a href="#">TensorFlow Hub</a></li>
+                        <li><a href="#">Hugging Face Transformers</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2>Stay Updated with Deep Learning Insights</h2>
+                <p>Subscribe to our newsletter to get the latest deep learning articles, code examples, and research insights delivered to your inbox.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Enter your email address" required>
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>AI<span class="highlight">Dev</span></h3>
+                    <p>Empowering the future through artificial intelligence</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Quick Links</h4>
+                        <ul>
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="index.html#about">About</a></li>
+                            <li><a href="index.html#projects">Projects</a></li>
+                            <li><a href="ml-articles.html">ML Articles</a></li>
+                            <li><a href="deep-learning-articles.html">DL Articles</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Resources</h4>
+                        <ul>
+                            <li><a href="index.html#resources">Courses</a></li>
+                            <li><a href="index.html#resources">Books</a></li>
+                            <li><a href="index.html#resources">Tools</a></li>
+                            <li><a href="ml-articles.html">ML Code Examples</a></li>
+                            <li><a href="deep-learning-articles.html">DL Code Examples</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 AI Development. Built with ❤️ for the AI community.</p>
+                <p class="footer-tech">Powered by <a href="https://github.com/acozmaj-dev/ai_development">GitHub Pages</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
