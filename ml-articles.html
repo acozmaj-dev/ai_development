@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore machine learning articles, analysis, and code examples. Learn about algorithms, implementations, and best practices.">
+    <meta name="keywords" content="Machine Learning, ML, Algorithms, Code, Analysis, Tutorial">
+    <title>Machine Learning Articles - AI Development</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">AI<span class="highlight">Dev</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="index.html#projects">Projects</a></li>
+                <li><a href="index.html#resources">Resources</a></li>
+                <li><a href="ml-articles.html" class="active">ML Articles</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+            <button class="nav-toggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="fade-in">Machine Learning <span class="gradient-text">Articles</span></h1>
+                <p class="hero-subtitle fade-in">Deep dives into algorithms, implementations, and best practices</p>
+                <div class="hero-buttons fade-in">
+                    <a href="#articles" class="btn btn-primary">Browse Articles</a>
+                    <a href="index.html#resources" class="btn btn-secondary">More Resources</a>
+                </div>
+            </div>
+            <div class="hero-visual fade-in">
+                <div class="ai-orb" style="background: var(--gradient-3);"></div>
+                <div class="ai-orb ai-orb-2" style="background: var(--gradient-1);"></div>
+                <div class="ai-orb ai-orb-3" style="background: var(--gradient-2);"></div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll Down</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- Introduction Section -->
+    <section class="intro">
+        <div class="container">
+            <h2 class="section-title">Welcome to <span class="highlight">ML Articles</span></h2>
+            <div class="intro-content">
+                <p>Machine Learning is one of the most exciting and rapidly evolving fields in computer science. This collection of articles, analyses, and code examples aims to provide comprehensive coverage of ML concepts, from fundamental algorithms to cutting-edge research.</p>
+                <p>Whether you're a beginner looking to understand the basics or an experienced practitioner seeking deep insights, you'll find valuable resources here.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="categories">
+        <div class="container">
+            <h2 class="section-title">Browse by <span class="highlight">Category</span></h2>
+            <div class="categories-grid">
+                <a href="#supervised" class="category-card">
+                    <div class="category-icon">📈</div>
+                    <h3>Supervised Learning</h3>
+                    <p>Classification, regression, and labeled data techniques</p>
+                </a>
+                <a href="#unsupervised" class="category-card">
+                    <div class="category-icon">🔍</div>
+                    <h3>Unsupervised Learning</h3>
+                    <p>Clustering, dimensionality reduction, and pattern discovery</p>
+                </a>
+                <a href="#reinforcement" class="category-card">
+                    <div class="category-icon">🎮</div>
+                    <h3>Reinforcement Learning</h3>
+                    <p>Agent-based learning through rewards and penalties</p>
+                </a>
+                <a href="#deep-learning" class="category-card">
+                    <div class="category-icon">🧠</div>
+                    <h3>Deep Learning</h3>
+                    <p>Neural networks, CNNs, RNNs, and transformers</p>
+                </a>
+                <a href="#practical" class="category-card">
+                    <div class="category-icon">🛠️</div>
+                    <h3>Practical Implementation</h3>
+                    <p>Real-world projects, code examples, and best practices</p>
+                </a>
+                <a href="#research" class="category-card">
+                    <div class="category-icon">🔬</div>
+                    <h3>Research & Analysis</h3>
+                    <p>Latest papers, trends, and academic insights</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Articles Section -->
+    <section id="articles" class="articles">
+        <div class="container">
+            <h2 class="section-title">Featured <span class="highlight">Articles</span></h2>
+            <div class="articles-grid">
+                <!-- Article 1 -->
+                <article class="article-card">
+                    <div class="article-image">
+                        <div class="article-placeholder">📊</div>
+                    </div>
+                    <div class="article-content">
+                        <div class="article-meta">
+                            <span class="article-category">Supervised Learning</span>
+                            <span class="article-date">Oct 15, 2024</span>
+                        </div>
+                        <h3>Understanding Linear Regression: From Theory to Practice</h3>
+                        <p>A comprehensive guide to understanding linear regression, including mathematical foundations, implementation in Python, and real-world applications.</p>
+                        <div class="article-tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">Scikit-learn</span>
+                            <span class="tag">Statistics</span>
+                        </div>
+                        <a href="#" class="read-more">Read Article →</a>
+                    </div>
+                </article>
+
+                <!-- Article 2 -->
+                <article class="article-card">
+                    <div class="article-image">
+                        <div class="article-placeholder">🌳</div>
+                    </div>
+                    <div class="article-content">
+                        <div class="article-meta">
+                            <span class="article-category">Supervised Learning</span>
+                            <span class="article-date">Sep 28, 2024</span>
+                        </div>
+                        <h3>Decision Trees and Random Forests Explained</h3>
+                        <p>Deep dive into tree-based algorithms, their advantages, limitations, and when to use them in your ML projects.</p>
+                        <div class="article-tags">
+                            <span class="tag">Decision Trees</span>
+                            <span class="tag">Ensemble Methods</span>
+                            <span class="tag">Classification</span>
+                        </div>
+                        <a href="#" class="read-more">Read Article →</a>
+                    </div>
+                </article>
+
+                <!-- Article 3 -->
+                <article class="article-card">
+                    <div class="article-image">
+                        <div class="article-placeholder">🔮</div>
+                    </div>
+                    <div class="article-content">
+                        <div class="article-meta">
+                            <span class="article-category">Unsupervised Learning</span>
+                            <span class="article-date">Sep 10, 2024</span>
+                        </div>
+                        <h3>K-Means Clustering: A Practical Guide</h3>
+                        <p>Learn how to implement K-Means clustering from scratch, understand the algorithm's mechanics, and apply it to real datasets.</p>
+                        <div class="article-tags">
+                            <span class="tag">Clustering</span>
+                            <span class="tag">Python</span>
+                            <span class="tag">Unsupervised</span>
+                        </div>
+                        <a href="#" class="read-more">Read Article →</a>
+                    </div>
+                </article>
+
+                <!-- Article 4 -->
+                <article class="article-card">
+                    <div class="article-image">
+                        <div class="article-placeholder">🧠</div>
+                    </div>
+                    <div class="article-content">
+                        <div class="article-meta">
+                            <span class="article-category">Deep Learning</span>
+                            <span class="article-date">Aug 22, 2024</span>
+                        </div>
+                        <h3>Building Your First Neural Network with PyTorch</h3>
+                        <p>Step-by-step tutorial on creating neural networks using PyTorch, from basic architectures to advanced techniques.</p>
+                        <div class="article-tags">
+                            <span class="tag">PyTorch</span>
+                            <span class="tag">Neural Networks</span>
+                            <span class="tag">Deep Learning</span>
+                        </div>
+                        <a href="#" class="read-more">Read Article →</a>
+                    </div>
+                </article>
+
+                <!-- Article 5 -->
+                <article class="article-card">
+                    <div class="article-image">
+                        <div class="article-placeholder">🎮</div>
+                    </div>
+                    <div class="article-content">
+                        <div class="article-meta">
+                            <span class="article-category">Reinforcement Learning</span>
+                            <span class="article-date">Aug 05, 2024</span>
+                        </div>
+                        <h3>Q-Learning: Teaching Agents to Make Decisions</h3>
+                        <p>Introduction to Q-Learning algorithm, its applications in game AI, and how to implement it for your projects.</p>
+                        <div class="article-tags">
+                            <span class="tag">Q-Learning</span>
+                            <span class="tag">RL</span>
+                            <span class="tag">Gym</span>
+                        </div>
+                        <a href="#" class="read-more">Read Article →</a>
+                    </div>
+                </article>
+
+                <!-- Article 6 -->
+                <article class="article-card">
+                    <div class="article-image">
+                        <div class="article-placeholder">🛠️</div>
+                    </div>
+                    <div class="article-content">
+                        <div class="article-meta">
+                            <span class="article-category">Practical Implementation</span>
+                            <span class="article-date">Jul 18, 2024</span>
+                        </div>
+                        <h3>ML Pipeline Best Practices: From Data to Deployment</h3>
+                        <p>Learn how to build robust machine learning pipelines, handle data preprocessing, and deploy models to production.</p>
+                        <div class="article-tags">
+                            <span class="tag">MLOps</span>
+                            <span class="tag">Deployment</span>
+                            <span class="tag">Best Practices</span>
+                        </div>
+                        <a href="#" class="read-more">Read Article →</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Code Examples Section -->
+    <section class="code-examples">
+        <div class="container">
+            <h2 class="section-title">Code <span class="highlight">Examples</span></h2>
+            <div class="code-grid">
+                <div class="code-card">
+                    <div class="code-header">
+                        <span class="code-icon">📝</span>
+                        <h3>Linear Regression Implementation</h3>
+                    </div>
+                    <div class="code-preview">
+                        <pre><code>from sklearn.linear_model import LinearRegression
+
+model = LinearRegression()
+model.fit(X_train, y_train)
+predictions = model.predict(X_test)</code></pre>
+                    </div>
+                    <a href="#" class="view-code">View Full Code →</a>
+                </div>
+
+                <div class="code-card">
+                    <div class="code-header">
+                        <span class="code-icon">📝</span>
+                        <h3>K-Means Clustering</h3>
+                    </div>
+                    <div class="code-preview">
+                        <pre><code>from sklearn.cluster import KMeans
+
+kmeans = KMeans(n_clusters=3, random_state=42)
+kmeans.fit(X_data)
+labels = kmeans.labels_
+centers = kmeans.cluster_centers_</code></pre>
+                    </div>
+                    <a href="#" class="view-code">View Full Code →</a>
+                </div>
+
+                <div class="code-card">
+                    <div class="code-header">
+                        <span class="code-icon">📝</span>
+                        <h3>Neural Network Basics</h3>
+                    </div>
+                    <div class="code-preview">
+                        <pre><code>import torch
+import torch.nn as nn
+
+class SimpleNN(nn.Module):
+    def __init__(self):
+        super().__init__()
+        self.fc1 = nn.Linear(10, 20)
+        self.relu = nn.ReLU()
+        self.fc2 = nn.Linear(20, 1)</code></pre>
+                    </div>
+                    <a href="#" class="view-code">View Full Code →</a>
+                </div>
+
+                <div class="code-card">
+                    <div class="code-header">
+                        <span class="code-icon">📝</span>
+                        <h3>Random Forest Classifier</h3>
+                    </div>
+                    <div class="code-preview">
+                        <pre><code>from sklearn.ensemble import RandomForestClassifier
+
+rf = RandomForestClassifier(
+    n_estimators=100,
+    max_depth=10,
+    random_state=42
+)
+rf.fit(X_train, y_train)</code></pre>
+                    </div>
+                    <a href="#" class="view-code">View Full Code →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resources Section -->
+    <section class="ml-resources">
+        <div class="container">
+            <h2 class="section-title">Additional <span class="highlight">Resources</span></h2>
+            <div class="resources-grid">
+                <div class="resource-card">
+                    <div class="resource-icon">📚</div>
+                    <h3>Recommended Books</h3>
+                    <ul>
+                        <li><a href="#">"Hands-On Machine Learning" by Aurélien Géron</a></li>
+                        <li><a href="#">"Pattern Recognition and Machine Learning" by Christopher Bishop</a></li>
+                        <li><a href="#">"Deep Learning" by Goodfellow, Bengio, and Courville</a></li>
+                    </ul>
+                </div>
+                <div class="resource-card">
+                    <div class="resource-icon">🎓</div>
+                    <h3>Courses</h3>
+                    <ul>
+                        <li><a href="#">Andrew Ng's Machine Learning Course</a></li>
+                        <li><a href="#">Stanford CS229: Machine Learning</a></li>
+                        <li><a href="#">Fast.ai Practical Deep Learning</a></li>
+                    </ul>
+                </div>
+                <div class="resource-card">
+                    <div class="resource-icon">🔬</div>
+                    <h3>Research Papers</h3>
+                    <ul>
+                        <li><a href="#">"Attention Is All You Need" (Transformers)</a></li>
+                        <li><a href="#">"Deep Residual Learning for Image Recognition" (ResNet)</a></li>
+                        <li><a href="#">"BERT: Pre-training of Deep Bidirectional Transformers"</a></li>
+                    </ul>
+                </div>
+                <div class="resource-card">
+                    <div class="resource-icon">🛠️</div>
+                    <h3>Tools & Libraries</h3>
+                    <ul>
+                        <li><a href="#">Scikit-learn Documentation</a></li>
+                        <li><a href="#">TensorFlow Hub</a></li>
+                        <li><a href="#">Hugging Face Transformers</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2>Stay Updated with ML Insights</h2>
+                <p>Subscribe to our newsletter to get the latest articles, code examples, and ML insights delivered to your inbox.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Enter your email address" required>
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>AI<span class="highlight">Dev</span></h3>
+                    <p>Empowering the future through artificial intelligence</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Quick Links</h4>
+                        <ul>
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="index.html#about">About</a></li>
+                            <li><a href="index.html#projects">Projects</a></li>
+                            <li><a href="ml-articles.html">ML Articles</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Resources</h4>
+                        <ul>
+                            <li><a href="index.html#resources">Courses</a></li>
+                            <li><a href="index.html#resources">Books</a></li>
+                            <li><a href="index.html#resources">Tools</a></li>
+                            <li><a href="ml-articles.html">Code Examples</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 AI Development. Built with ❤️ for the AI community.</p>
+                <p class="footer-tech">Powered by <a href="https://github.com/acozmaj-dev/ai_development">GitHub Pages</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
