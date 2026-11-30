@@ -3,30 +3,345 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>GitHub Pages Demo</title>
+    <meta name="description" content="AI Development - Exploring the frontier of artificial intelligence and machine learning">
+    <meta name="keywords" content="AI, Machine Learning, Deep Learning, Neural Networks, Artificial Intelligence">
+    <title>AI Development - Exploring the Future</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <header>
-        <h1>Welcome to GitHub Pages</h1>
-        <p>This is a demo site created for acozmaj-dev/ai_development</p>
-    </header>
-    <main>
-        <section class="features">
-            <h2>Features</h2>
-            <ul>
-                <li>Responsive Design</li>
-                <li>Static HTML/CSS</li>
-                <li>GitHub Pages Hosting</li>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">AI<span class="highlight">Dev</span></a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#resources">Resources</a></li>
+                <li><a href="#contact">Contact</a></li>
             </ul>
-        </section>
-        <section class="contact">
-            <h2>Contact</h2>
-            <p>Visit <a href="https://github.com/acozmaj-dev/ai_development">GitHub Repository</a></p>
-        </section>
-    </main>
-    <footer>
-        <p>&copy; 2024 GitHub Pages Demo</p>
+            <button class="nav-toggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="fade-in">Welcome to <span class="gradient-text">AI Development</span></h1>
+                <p class="hero-subtitle fade-in">Exploring the cutting edge of artificial intelligence and machine learning</p>
+                <div class="hero-buttons fade-in">
+                    <a href="#projects" class="btn btn-primary">Explore Projects</a>
+                    <a href="#resources" class="btn btn-secondary">Learn More</a>
+                </div>
+            </div>
+            <div class="hero-visual fade-in">
+                <div class="ai-orb"></div>
+                <div class="ai-orb ai-orb-2"></div>
+                <div class="ai-orb ai-orb-3"></div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll Down</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About <span class="highlight">AI Development</span></h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>AI Development is a comprehensive resource dedicated to exploring the fascinating world of artificial intelligence and machine learning. We believe in the transformative power of AI to shape our future and create innovative solutions for complex problems.</p>
+                    <p>Our mission is to bridge the gap between cutting-edge research and practical applications, making AI accessible to developers, researchers, and enthusiasts worldwide.</p>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-card">
+                        <div class="stat-number" data-target="150">0</div>
+                        <div class="stat-label">Projects</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number" data-target="50">0</div>
+                        <div class="stat-label">Tutorials</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number" data-target="10">0</div>
+                        <div class="stat-label">Years</div>
+                        <div class="stat-sublabel">of AI Research</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <h2 class="section-title">Our <span class="highlight">Focus Areas</span></h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🧠</div>
+                    <h3>Machine Learning</h3>
+                    <p>From supervised learning to reinforcement learning, explore various ML algorithms and their applications.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🔮</div>
+                    <h3>Deep Learning</h3>
+                    <p>Neural networks, CNNs, RNNs, and transformers - the building blocks of modern AI systems.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🤖</div>
+                    <h3>NLP</h3>
+                    <p>Natural Language Processing for text understanding, generation, and language models.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">👁️</div>
+                    <h3>Computer Vision</h3>
+                    <p>Image recognition, object detection, and visual understanding systems.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🌐</div>
+                    <h3>Generative AI</h3>
+                    <p>Creating art, music, text, and more with AI-powered generative models.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>AI Ethics</h3>
+                    <p>Responsible AI development, bias mitigation, and ethical considerations.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Featured <span class="highlight">Projects</span></h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-placeholder">📊</div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Predictive Analytics</h3>
+                        <p>Build ML models to predict future trends using historical data.</p>
+                        <div class="project-tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">Scikit-learn</span>
+                            <span class="tag">Pandas</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-placeholder">🎨</div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Image Classification</h3>
+                        <p>Deep learning model for automatic image categorization.</p>
+                        <div class="project-tags">
+                            <span class="tag">TensorFlow</span>
+                            <span class="tag">CNN</span>
+                            <span class="tag">Keras</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-placeholder">💬</div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Chatbot Assistant</h3>
+                        <p>NLP-powered conversational AI for customer support.</p>
+                        <div class="project-tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">NLTK</span>
+                            <span class="tag">Flask</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-placeholder">🎵</div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Music Generation</h3>
+                        <p>AI model that creates original music compositions.</p>
+                        <div class="project-tags">
+                            <span class="tag">PyTorch</span>
+                            <span class="tag">GAN</span>
+                            <span class="tag">Audio</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resources Section -->
+    <section id="resources" class="resources">
+        <div class="container">
+            <h2 class="section-title">Learning <span class="highlight">Resources</span></h2>
+            <div class="resources-grid">
+                <div class="resource-card">
+                    <div class="resource-icon">📚</div>
+                    <h3>Courses</h3>
+                    <ul>
+                        <li><a href="#">Machine Learning Specialization</a></li>
+                        <li><a href="#">Deep Learning Course</a></li>
+                        <li><a href="#">NLP with Transformers</a></li>
+                    </ul>
+                </div>
+                <div class="resource-card">
+                    <div class="resource-icon">📖</div>
+                    <h3>Books</h3>
+                    <ul>
+                        <li><a href="#">Deep Learning by Goodfellow</a></li>
+                        <li><a href="#">Hands-On ML by Aurélien Géron</a></li>
+                        <li><a href="#">Pattern Recognition by Bishop</a></li>
+                    </ul>
+                </div>
+                <div class="resource-card">
+                    <div class="resource-icon">🔬</div>
+                    <h3>Papers</h3>
+                    <ul>
+                        <li><a href="#">Attention Is All You Need</a></li>
+                        <li><a href="#">ResNet: Deep Residual Learning</a></li>
+                        <li><a href="#">BERT Pre-training</a></li>
+                    </ul>
+                </div>
+                <div class="resource-card">
+                    <div class="resource-icon">🛠️</div>
+                    <h3>Tools</h3>
+                    <ul>
+                        <li><a href="#">TensorFlow Hub</a></li>
+                        <li><a href="#">Hugging Face</a></li>
+                        <li><a href="#">Kaggle Kernels</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Timeline Section -->
+    <section class="timeline">
+        <div class="container">
+            <h2 class="section-title">Our <span class="highlight">Journey</span></h2>
+            <div class="timeline-container">
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-year">2014</span>
+                        <h3>Foundation</h3>
+                        <p>Started exploring machine learning fundamentals</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-year">2017</span>
+                        <h3>Deep Learning</h3>
+                        <p>Dived into neural networks and transformers</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-year">2020</span>
+                        <h3>Generative AI</h3>
+                        <p>Explored GANs, diffusion models, and LLMs</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-year">2024</span>
+                        <h3>AI Revolution</h3>
+                        <p>Building comprehensive AI development resources</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get in <span class="highlight">Touch</span></h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Let's Connect</h3>
+                    <p>Have questions or want to collaborate? We'd love to hear from you!</p>
+                    <div class="contact-links">
+                        <a href="https://github.com/acozmaj-dev/ai_development" class="contact-link">
+                            <span class="contact-icon">🐙</span>
+                            <span>GitHub</span>
+                        </a>
+                        <a href="mailto:contact@aidemo.dev" class="contact-link">
+                            <span class="contact-icon">✉️</span>
+                            <span>Email</span>
+                        </a>
+                        <a href="#" class="contact-link">
+                            <span class="contact-icon">📝</span>
+                            <span>Newsletter</span>
+                        </a>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" id="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" placeholder="Your Message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>AI<span class="highlight">Dev</span></h3>
+                    <p>Empowering the future through artificial intelligence</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Quick Links</h4>
+                        <ul>
+                            <li><a href="#home">Home</a></li>
+                            <li><a href="#about">About</a></li>
+                            <li><a href="#projects">Projects</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Resources</h4>
+                        <ul>
+                            <li><a href="#resources">Courses</a></li>
+                            <li><a href="#resources">Books</a></li>
+                            <li><a href="#resources">Tools</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 AI Development. Built with ❤️ for the AI community.</p>
+                <p class="footer-tech">Powered by <a href="https://github.com/acozmaj-dev/ai_development">GitHub Pages</a></p>
+            </div>
+        </div>
     </footer>
+
+    <script src="js/main.js"></script>
 </body>
 </html>
