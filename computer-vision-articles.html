@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore computer vision articles, analysis, and code examples. Learn about image processing, object detection, segmentation, and more.">
+    <meta name="keywords" content="Computer Vision, Image Processing, Object Detection, Segmentation, CNN, OpenCV, YOLO">
+    <title>Computer Vision Articles - AI Development</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">AI<span class="highlight">Dev</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="index.html#projects">Projects</a></li>
+                <li><a href="index.html#resources">Resources</a></li>
+                <li><a href="ml-articles.html">ML Articles</a></li>
+                <li><a href="deep-learning-articles.html">DL Articles</a></li>
+                <li><a href="computer-vision-articles.html" class="active">CV Articles</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+            <button class="nav-toggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="fade-in">Computer Vision <span class="gradient-text">Articles</span></h1>
+                <p class="hero-subtitle fade-in">Image processing, object detection, and visual understanding</p>
+                <div class="hero-buttons fade-in">
+                    <a href="#articles" class="btn btn-primary">Browse Articles</a>
+                    <a href="index.html#resources" class="btn btn-secondary">More Resources</a>
+                </div>
+            </div>
+            <div class="hero-visual fade-in">
+                <div class="ai-orb" style="background: var(--gradient-3);"></div>
+                <div class="ai-orb ai-orb-2" style="background: var(--gradient-2);"></div>
+                <div class="ai-orb ai-orb-3" style="background: var(--gradient-1);"></div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll Down</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- Introduction Section -->
+    <section class="intro">
+        <div class="container">
+            <h2 class="section-title">Welcome to <span class="highlight">Computer Vision</span></h2>
+            <div class="intro-content">
+                <p>Computer Vision enables machines to interpret and understand visual information from the world. From simple image filtering to complex object detection and scene understanding, this field has transformed how we interact with technology.</p>
+                <p>Explore practical implementations, state-of-the-art models, and real-world applications in this comprehensive collection of articles and tutorials.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="categories">
+        <div class="container">
+            <h2 class="section-title">Browse by <span class="highlight">Topic</span></h2>
+            <div class="categories-grid">
+                <a href="#image-processing" class="category-card">
+                    <div class="category-icon">🖼️</div>
+                    <h3>Image Processing</h3>
+                    <p>Filtering, enhancement, and preprocessing techniques</p>
+                </a>
+                <a href="#object-detection" class="category-card">
+                    <div class="category-icon">🔍</div>
+                    <h3>Object Detection</h3>
+                    <p>YOLO, SSD, Faster R-CNN and real-time detection</p>
+                </a>
+                <a href="#segmentation" class="category-card">
+                    <div class="category-icon">🎯</div>
+                    <h3>Image Segmentation</h3>
+                    <p>Pixel-level classification and instance segmentation</p>
+                </a>
+                <a href="#face-recognition" class="category-card">
+                    <div class="category-icon">👤</div>
+                    <h3>Face Recognition</h3>
+                    <p>Face detection, verification, and identification</p>
+                </a>
+                <a href="#scene-understanding" class="category-card">
+                    <div class="category-icon">🏙️</div>
+                    <h3>Scene Understanding</h3>
+                    <p>Scene classification and spatial reasoning</p>
+                </a>
+                <a href="#video-analysis" class="category-card">
+                    <div class="category-icon">🎥</div>
+                    <h3>Video Analysis</h3>
+                    <p>Action recognition and temporal understanding</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Articles Section -->
+    <section id="articles" class="articles">
+        <div class="container">
+            <h2 class="section-title">Featured <span class="highlight">Articles</span></h2>
+            <div class="articles-grid">
+                <!-- Article 1 -->
+                <article class="article-card">
+                    <div class="article-image">
+                        <div class="article-placeholder">🖼️</div>
+                    </div>
+                    <div class="article-content">
+                        <div class="article-meta">
+                            <span class="article-category">Image Processing</span>
+                            <span class="article-date">Nov 08, 2024</span>
+                        </div>
+                        <h3>Image Preprocessing Techniques: A Complete Guide</h3>
+                        <p>Learn essential image preprocessing techniques including normalization, augmentation, and feature extraction for computer vision tasks.</p>
+                        <div class="article-tags">
+                            <span class="tag">OpenCV</span>
+                            <span class="tag">Preprocessing</span>
+                            <span class="tag">Python</span>
+                        </div>
+                        <a href="#" class="read-more">Read Article →</a>
+                    </div>
+                </article>
+
+                <!-- Article 2 -->
+                <article class="article-card">
+                    <div class="article-image">
+                        <div class="article-placeholder">🔍</div>
+                    </div>
+                    <div class="article-content">
+                        <div class="article-meta">
+                            <span class="article-category">Object Detection</span>
+                            <span class="article-date">Oct 25, 2024</span>
+                        </div>
+                        <h3>YOLOv8: Real-Time Object Detection in Minutes</h3>
+                        <p>Build a production-ready object detection model using YOLOv8. From training to deployment with practical examples.</p>
+                        <div class="article-tags">
+                            <span class="tag">YOLO</span>
+                            <span class="tag">Object Detection</span>
+                            <span class="tag">Ultralytics</span>
+                        </div>
+                        <a href="#" class="read-more">Read Article →</a>
+                    </div>
+                </article>
+
+                <!-- Article 3 -->
+                <article class="article-card">
+                    <div class="article-image">
+                        <div class="article-placeholder">🎯</div>
+                    </div>
+                    <div class="article-content">
+                        <div class="article-meta">
+                            <span class="article-category">Segmentation</span>
+                            <span class="article-date">Oct 12, 2024</span>
+                        </div>
+                        <h3>U-Net for Medical Image Segmentation</h3>
+                        <p>Implement U-Net architecture for precise pixel-level segmentation in medical imaging applications.</p>
+                        <div class="article-tags">
+                            <span class="tag">U-Net</span>
+                            <span class="tag">Segmentation</span>
+                            <span class="tag">Medical AI</span>
+                        </div>
+                        <a href="#" class="read-more">Read Article →</a>
+                    </div>
+                </article>
+
+                <!-- Article 4 -->
+                <article class="article-card">
+                    <div class="article-image">
+                        <div class="article-placeholder">👤</div>
+                    </div>
+                    <div class="article-content">
+                        <div class="article-meta">
+                            <span class="article-category">Face Recognition</span>
+                            <span class="article-date">Sep 28, 2024</span>
+                        </div>
+                        <h3>Face Recognition with Deep Learning: From Detection to Verification</h3>
+                        <p>Complete guide to building a face recognition system using CNNs, from face detection to identity verification.</p>
+                        <div class="article-tags">
+                            <span class="tag">Face Recognition</span>
+                            <span class="tag">FaceNet</span>
+                            <span class="tag">Deep Learning</span>
+                        </div>
+                        <a href="#" class="read-more">Read Article →</a>
+                    </div>
+                </article>
+
+                <!-- Article 5 -->
+                <article class="article-card">
+                    <div class="article-image">
+                        <div class="article-placeholder">🏙️</div>
+                    </div>
+                    <div class="article-content">
+                        <div class="article-meta">
+                            <span class="article-category">Scene Understanding</span>
+                            <span class="article-date">Sep 15, 2024</span>
+                        </div>
+                        <h3>Scene Classification with CNNs: Understanding Environments</h3>
+                        <p>Learn how to classify and understand scenes using convolutional neural networks and transfer learning.</p>
+                        <div class="article-tags">
+                            <span class="tag">Scene Classification</span>
+                            <span class="tag">Transfer Learning</span>
+                            <span class="tag">CNN</span>
+                        </div>
+                        <a href="#" class="read-more">Read Article →</a>
+                    </div>
+                </article>
+
+                <!-- Article 6 -->
+                <article class="article-card">
+                    <div class="article-image">
+                        <div class="article-placeholder">🎥</div>
+                    </div>
+                    <div class="article-content">
+                        <div class="article-meta">
+                            <span class="article-category">Video Analysis</span>
+                            <span class="article-date">Sep 02, 2024</span>
+                        </div>
+                        <h3>Action Recognition with 3D CNNs and Temporal Models</h3>
+                        <p>Understanding and recognizing actions in video sequences using 3D CNNs and temporal attention mechanisms.</p>
+                        <div class="article-tags">
+                            <span class="tag">Action Recognition</span>
+                            <span class="tag">3D CNN</span>
+                            <span class="tag">Video AI</span>
+                        </div>
+                        <a href="#" class="read-more">Read Article →</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Code Examples Section -->
+    <section class="code-examples">
+        <div class="container">
+            <h2 class="section-title">Code <span class="highlight">Examples</span></h2>
+            <div class="code-grid">
+                <div class="code-card">
+                    <div class="code-header">
+                        <span class="code-icon">📝</span>
+                        <h3>Image Preprocessing</h3>
+                    </div>
+                    <div class="code-preview">
+                        <pre><code>import cv2
+import numpy as np
+
+def preprocess_image(image_path):
+    img = cv2.imread(image_path)
+    img = cv2.resize(img, (224, 224))
+    img = cv2.cvtColor(img, cv2.COLOR_BGR2RGB)
+    img = img.astype(np.float32) / 255.0
+    return img</code></pre>
+                    </div>
+                    <a href="#" class="view-code">View Full Code →</a>
+                </div>
+
+                <div class="code-card">
+                    <div class="code-header">
+                        <span class="code-icon">📝</span>
+                        <h3>Object Detection</h3>
+                    </div>
+                    <div class="code-preview">
+                        <pre><code>from ultralytics import YOLO
+
+# Load model
+model = YOLO('yolov8n.pt')
+
+# Predict
+results = model.predict(source='image.jpg', conf=0.25)
+
+# Display results
+for result in results:
+    boxes = result.boxes
+    for box in boxes:</code></pre>
+                    </div>
+                    <a href="#" class="view-code">View Full Code →</a>
+                </div>
+
+                <div class="code-card">
+                    <div class="code-header">
+                        <span class="code-icon">📝</span>
+                        <h3>Face Detection</h3>
+                    </div>
+                    <div class="code-preview">
+                        <pre><code>import cv2
+
+def detect_faces(image_path):
+    face_cascade = cv2.CascadeClassifier(
+        cv2.data.haarcascades + 'haarcascade_frontalface_default.xml'
+    )
+    img = cv2.imread(image_path)
+    gray = cv2.cvtColor(img, cv2.COLOR_BGR2GRAY)
+    faces = face_cascade.detectMultiScale(gray, 1.3, 5)
+    return faces</code></pre>
+                    </div>
+                    <a href="#" class="view-code">View Full Code →</a>
+                </div>
+
+                <div class="code-card">
+                    <div class="code-header">
+                        <span class="code-icon">📝</span>
+                        <h3>Image Segmentation</h3>
+                    </div>
+                    <div class="code-preview">
+                        <pre><code>from segment_anything import sam_model_registry
+import torch
+
+sam = sam_model_registry["vit_h"](checkpoint="sam_vit_h_4b8939.pth")
+sam.to(device='cuda')
+
+image = torch.cuda.FloatTensor(np.array(image))
+outputs = sam(image=image)</code></pre>
+                    </div>
+                    <a href="#" class="view-code">View Full Code →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resources Section -->
+    <section class="cv-resources">
+        <div class="container">
+            <h2 class="section-title">Additional <span class="highlight">Resources</span></h2>
+            <div class="resources-grid">
+                <div class="resource-card">
+                    <div class="resource-icon">📚</div>
+                    <h3>Recommended Books</h3>
+                    <ul>
+                        <li><a href="#">"Computer Vision: Algorithms and Applications" by Szeliski</a></li>
+                        <li><a href="#">"Deep Learning for Computer Vision" by Ronneberger</a></li>
+                        <li><a href="#">"Learning OpenCV" by Bradski and Kaehler</a></li>
+                    </ul>
+                </div>
+                <div class="resource-card">
+                    <div class="resource-icon">🎓</div>
+                    <h3>Courses</h3>
+                    <ul>
+                        <li><a href="#">CS231n: CNNs for Visual Recognition (Stanford)</a></li>
+                        <li><a href="#">CVPR Tutorial: Deep Learning for CV</a></li>
+                        <li><a href="#">UFLN: Computer Vision (MIT)</a></li>
+                    </ul>
+                </div>
+                <div class="resource-card">
+                    <div class="resource-icon">🔬</div>
+                    <h3>Research Papers</h3>
+                    <ul>
+                        <li><a href="#">"You Only Look Once" (YOLO)</a></li>
+                        <li><a href="#">"Faster R-CNN: Towards Real-Time Object Detection"</a></li>
+                        <li><a href="#">"U-Net: Convolutional Networks for Biomedical Image Segmentation"</a></li>
+                    </ul>
+                </div>
+                <div class="resource-card">
+                    <div class="resource-icon">🛠️</div>
+                    <h3>Tools & Libraries</h3>
+                    <ul>
+                        <li><a href="#">OpenCV Documentation</a></li>
+                        <li><a href="#">Detectron2 (Facebook AI)</a></li>
+                        <li><a href="#">MMDetection (OpenMMLab)</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2>Stay Updated with Computer Vision Insights</h2>
+                <p>Subscribe to our newsletter to get the latest computer vision articles, code examples, and research insights delivered to your inbox.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Enter your email address" required>
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>AI<span class="highlight">Dev</span></h3>
+                    <p>Empowering the future through artificial intelligence</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Quick Links</h4>
+                        <ul>
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="index.html#about">About</a></li>
+                            <li><a href="index.html#projects">Projects</a></li>
+                            <li><a href="ml-articles.html">ML Articles</a></li>
+                            <li><a href="deep-learning-articles.html">DL Articles</a></li>
+                            <li><a href="computer-vision-articles.html">CV Articles</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Resources</h4>
+                        <ul>
+                            <li><a href="index.html#resources">Courses</a></li>
+                            <li><a href="index.html#resources">Books</a></li>
+                            <li><a href="index.html#resources">Tools</a></li>
+                            <li><a href="ml-articles.html">ML Code Examples</a></li>
+                            <li><a href="deep-learning-articles.html">DL Code Examples</a></li>
+                            <li><a href="computer-vision-articles.html">CV Code Examples</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 AI Development. Built with ❤️ for the AI community.</p>
+                <p class="footer-tech">Powered by <a href="https://github.com/acozmaj-dev/ai_development">GitHub Pages</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

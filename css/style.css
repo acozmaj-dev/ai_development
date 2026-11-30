@@ -1294,3 +1294,8 @@ section {
 .dl-resources {
     background: var(--light-bg);
 }
+
+/* Computer Vision Resources Section */
+.cv-resources {
+    background: var(--light-bg);
+}
